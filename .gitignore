@@ -1,0 +1,8 @@
+airflow_home/
+venv/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+data/raw_products.json
+data/cleaned_products.csv
